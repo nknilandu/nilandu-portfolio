@@ -1,86 +1,250 @@
 [
   {
+    "id": "supporthub-saas-01",
+    "title": "SupportHub — AI-Powered Multi-Tenant Customer Support & Ticketing SaaS",
+    "description": "SupportHub is an enterprise-ready, multi-tenant B2B customer support and helpdesk SaaS platform engineered for complete company-scoped data isolation, granular 4-tier role-based access control (Owner, Manager, Support Agent, Customer), automated Stripe subscription billing with webhook synchronization, and intelligent AI ticket triage and reply drafting powered by OpenRouter.",
+    "longDescription": [
+      "SupportHub solves the architectural complexity of scaling multi-organization customer support inside a single shared SaaS infrastructure. Every registered company operates inside a strictly isolated tenant workspace where support tickets, internal agent-only notes, team invitations, customer profiles, and performance analytics are scoped to their unique organization ID in MongoDB—guaranteeing zero cross-tenant data leakage.",
+      "To dramatically reduce first-response times and agent workload, every incoming customer support ticket is automatically routed through an intelligent AI triage pipeline integrated with OpenRouter. The AI engine analyzes ticket context to classify urgency levels (Low, Medium, High, Urgent), categorize issues, recommend step-by-step troubleshooting workflows, and generate context-aware draft responses directly inside the real-time ticket conversation thread.",
+      "Workspace governance and security are enforced end-to-end using Firebase Authentication paired with server-side Firebase Admin SDK JWT verification and custom Express RBAC middleware. Company Owners can invite team members via secure email invitation flows, assign specific roles (Manager, Support Agent), and manage workspace subscription tiers seamlessly through Stripe Checkout and automated Stripe webhook listeners.",
+      "On the frontend, SupportHub delivers a fast, responsive, and distraction-free helpdesk interface built with React.js and Tailwind CSS—featuring dedicated role-based dashboards, live ticket filtering by status and priority, public vs. internal agent note toggles, and real-time workspace metrics."
+    ],
+    "img": "https://raw.githubusercontent.com/nknilandu/support-hub/main/src/assets/supportHub_landing_page.png",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nknilandu/support-hub/main/src/assets/supportHub_landing_page.png"
+    ],
+    "tech": [
+      "React.js",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Firebase Auth",
+      "Firebase Admin SDK",
+      "Stripe",
+      "OpenRouter AI",
+      "Express Rate Limit"
+    ],
+    "github": "https://github.com/nknilandu/support-hub",
+    "live": "https://supporthub-ai.netlify.app/",
+    "imgHoverScale": "scale-105",
+    "keyFeatures": [
+      "Strict Multi-Tenant Data Isolation: Every database query and aggregation pipeline is scoped by organization ID to completely prevent cross-company data exposure.",
+      "AI-Powered Ticket Triage & Smart Drafting: Automated urgency classification, issue tagging, and context-aware agent reply generation powered by OpenRouter AI.",
+      "Granular 4-Role RBAC System: Tailored dashboards, route guards, and API permissions for Workspace Owners, Managers, Support Agents, and Customers.",
+      "Stripe SaaS Billing & Webhooks: End-to-end subscription checkout, plan upgrades/downgrades, and automated webhook event synchronization for workspace seat and feature limits.",
+      "Collaborative Ticket Threads & Internal Notes: Unified conversation timeline supporting customer-visible replies alongside private internal notes for team collaboration.",
+      "Team Onboarding & Invitation Workflow: Secure role-based member invitation system allowing Owners and Managers to scale their support teams effortlessly.",
+      "Production-Grade API Security: Protected with Firebase Admin JWT verification, express-rate-limit middleware against brute-force/abuse, and modular Express architecture."
+    ],
+    "challengeFaced": [
+      "Enforcing airtight tenant-level data isolation across every MongoDB query, update, and aggregation pipeline without sacrificing query performance.",
+      "Synchronizing Firebase Authentication ID tokens with custom backend organization role claims and asynchronous Stripe subscription webhook states.",
+      "Engineering deterministic, structured prompts for OpenRouter AI models so ticket priority classification and suggested replies remain accurate and consistent.",
+      "Designing clean state management across four distinct user roles (Owner, Manager, Agent, Customer) so unauthorized actions are blocked both in the UI and at the API layer."
+    ],
+    "futureImprovement": [
+      "Implement WebSocket (Socket.io) real-time bidirectional messaging, live agent typing indicators, and instant browser push notifications.",
+      "Integrate a RAG (Retrieval-Augmented Generation) knowledge-base engine so companies can upload PDFs/docs and let AI draft answers grounded in their own documentation.",
+      "Build automated SLA (Service Level Agreement) countdown timers, breach alerts, and comprehensive agent resolution-time analytics charts.",
+      "Add inbound email-to-ticket piping so customer emails automatically convert into trackable workspace tickets."
+    ]
+  },
+  {
+    "id": "sokhbilash-ecom-02",
+    "title": "শখবিলাস (Sokhbilash) — Full-Stack Lifestyle & Fashion E-Commerce Platform",
+    "description": "Sokhbilash (শখবিলাস) is a modern, full-stack lifestyle and fashion e-commerce web application engineered for seamless online retail—featuring dynamic multi-criteria product discovery, persistent cart and state synchronization, real-time end-to-end order tracking, and a comprehensive role-protected Admin Inventory & Order Management Dashboard.",
+    "longDescription": [
+      "Sokhbilash (শখবিলাস) is built from the ground up to deliver a fast, mobile-first, and culturally tailored e-commerce experience for lifestyle and fashion shoppers. Customers can effortlessly explore curated product collections, filter catalogs dynamically by category, price range, and availability, and inspect detailed product pages complete with high-resolution visuals, size/variant specifications, and real-time stock indicators.",
+      "The shopping and checkout pipeline is designed for zero friction, featuring a persistent shopping cart with instant quantity adjustments, automated subtotal and delivery fee calculations, and streamlined order placement. Once an order is submitted, customers can monitor its live fulfillment lifecycle—from Pending and Processing to Shipped and Delivered—directly inside their personal order tracking dashboard.",
+      "On the operational side, store administrators gain full control through a dedicated, authentication-guarded Admin Control Panel. Admins can perform full CRUD operations on product listings, adjust live stock counts, review customer order histories, and update order fulfillment statuses in real time.",
+      "Backed by a modular Node.js and Express.js REST API, MongoDB data persistence, and Firebase Authentication, the platform balances responsive DaisyUI & Tailwind CSS aesthetics with reliable backend validation and user feedback powered by SweetAlert2."
+    ],
+    "img": "https://github.com/nknilandu/sokh-bilash/blob/main/screenshots/screenshot-sokhbilash.png?raw=true",
+    "screenshots": [
+      "https://github.com/nknilandu/sokh-bilash/blob/main/screenshots/screenshot-sokhbilash.png?raw=true"
+    ],
+    "tech": [
+      "React.js",
+      "Tailwind CSS",
+      "DaisyUI",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Firebase Auth",
+      "React Router",
+      "SweetAlert2",
+      "Recharts"
+    ],
+    "github": "https://github.com/nknilandu/sokh-bilash",
+    "live": "https://sokhbilash.netlify.app/",
+    "imgHoverScale": "scale-105",
+    "keyFeatures": [
+      "Dynamic Product Catalog & Smart Filtering: Instant keyword search paired with multi-attribute filtering by category, price range, and live stock availability.",
+      "Persistent Shopping Cart & Checkout Flow: Seamless cart state persistence with real-time quantity updates, dynamic pricing summaries, and validated checkout submission.",
+      "Real-Time Order Lifecycle Tracking: Dedicated customer dashboard displaying live fulfillment progress across Pending, Processing, Shipped, and Delivered stages.",
+      "Protected Admin Inventory & Order Dashboard: Role-verified admin workspace for creating, updating, and deleting products, managing stock levels, and processing customer orders.",
+      "Bilingual-Friendly & Mobile-First UI: Clean, responsive storefront crafted with Tailwind CSS and DaisyUI to ensure fast load times across mobile and desktop devices.",
+      "Interactive User Feedback & Alerts: Polished confirmation dialogs, toast alerts, and form validation feedback powered by SweetAlert2."
+    ],
+    "challengeFaced": [
+      "Preventing inventory race conditions and overselling during concurrent user cart updates and simultaneous checkout submissions.",
+      "Designing a clean, culturally resonant, bilingual-friendly storefront layout that remains lightweight and fast on slower mobile networks.",
+      "Synchronizing multi-stage order status transitions accurately between the customer tracking view and the admin fulfillment dashboard.",
+      "Securing administrative CRUD routes and sensitive order endpoints using Firebase authentication tokens and custom Express middleware."
+    ],
+    "futureImprovement": [
+      "Integrate Bangladeshi local payment gateways (SSLCommerz, bKash, and Nagad) alongside international card checkout.",
+      "Add verified buyer product reviews, star ratings, and persistent user wishlists for repeat engagement.",
+      "Implement automated downloadable PDF invoice generation upon order confirmation and delivery.",
+      "Add an admin sales analytics dashboard with revenue charts, top-selling product insights, and low-stock alert notifications."
+    ]
+  },
+  {
     "id": "aojt9e48nic1",
-    "title": "AssetVerse - Corporate Asset Management System",
-    "description": "AssetVerse is a modern, enterprise-grade web application designed to help companies manage their internal assets efficiently. The platform streamlines the process of assigning assets, requesting assets, affiliating employees with companies, and tracking resources in a fully automated environment.",
+    "title": "AssetVerse — Enterprise Corporate Asset & Inventory Management SaaS",
+    "description": "AssetVerse is an enterprise-grade, full-stack B2B corporate asset management system engineered to eliminate spreadsheet-driven tracking—streamlining hardware and software lifecycle allocation, multi-company employee affiliations, automated approval workflows, subscription seat enforcement, and real-time HR inventory analytics.",
+    "longDescription": [
+      "AssetVerse replaces fragmented manual spreadsheets in growing organizations by centralizing corporate hardware and software asset tracking into a single automated platform. HR Managers can register organizational inventories with product imagery, categorize items as returnable (laptops, monitors, phones) or non-returnable (stationery, accessories), and monitor live stock availability in real time.",
+      "The platform supports a multi-company employee affiliation architecture where employees can associate with one or multiple organizations simultaneously. Employees browse available assets across their affiliated companies and submit instant asset requests, while HR Managers review, approve, or reject requests from a dedicated control dashboard that automatically deducts inventory counts, logs assignment timestamps, and manages returnable asset check-ins.",
+      "To support scalable B2B adoption, AssetVerse enforces subscription package seat limits directly within the HR onboarding and team management flow—allowing HR Managers to upgrade employee capacity tiers dynamically when expanding their workforce.",
+      "Secured end-to-end with Firebase Authentication, server-side JWT verification, and role-based route protection across React Router, the backend leverages Express.js and MongoDB aggregation pipelines to power interactive inventory distribution charts, overdue tracking, and printable HR asset allocation reports."
+    ],
     "img": "https://raw.githubusercontent.com/nknilandu/AssetVerse/refs/heads/main/proj1.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nknilandu/AssetVerse/refs/heads/main/proj1.webp"
+    ],
     "tech": [
       "React.js",
       "Node.js",
       "Express.js",
       "MongoDB",
-      "Firebase",
+      "Firebase Auth",
+      "JWT",
       "Tailwind CSS",
+      "Recharts",
       "Netlify",
       "Vercel"
     ],
     "github": "https://github.com/nknilandu/AssetVerse.git",
     "live": "https://asset-verse-com.netlify.app/",
     "imgHoverScale": "scale-105",
+    "keyFeatures": [
+      "Dual-Role Workspace Architecture: Dedicated, role-isolated portals and navigation flows tailored specifically for HR Managers and Employees.",
+      "End-to-End Asset Lifecycle Automation: Streamlined workflows covering asset registration, employee requests, HR approvals/rejections, direct assignments, and returnable item check-ins.",
+      "Multi-Company Employee Affiliation System: Enables employees to affiliate with multiple companies while maintaining strict company-scoped asset visibility.",
+      "HR Subscription Package & Seat Enforcement: Built-in team capacity limits with seamless package upgrade flows as organizational headcount scales.",
+      "Advanced Inventory Filtering & Search: Real-time filtering by stock status (Available vs. Out of Stock), asset type (Returnable vs. Non-Returnable), and keyword search.",
+      "Interactive HR Analytics & Printable Reports: Visual asset distribution charts powered by MongoDB aggregation pipelines alongside formatted, print-ready employee allocation summaries."
+    ],
     "challengeFaced": [
-      "Integrating real-time asset tracking across multiple departments",
-      "Ensuring secure user authentication and role-based access",
-      "Optimizing database queries for large datasets"
+      "Architecting real-time asset and affiliation tracking across employees linked to multiple independent companies without data overlap.",
+      "Maintaining persistent JWT authentication and strict role-based route guards across browser reloads and asynchronous Firebase token refreshes.",
+      "Optimizing complex MongoDB queries and aggregation pipelines to compute live stock counts, pending request metrics, and returnable vs. non-returnable ratios.",
+      "Enforcing atomic stock deductions and HR package seat limits concurrently during rapid asset approval actions."
     ],
     "futureImprovement": [
-      "Add advanced analytics dashboard",
-      "Implement AI-based asset allocation suggestions",
-      "Add mobile app support"
+      "Integrate QR code and barcode generation/scanning for instant physical asset check-in, check-out, and audit verification.",
+      "Implement AI-driven asset utilization forecasting and automated email alerts for overdue returnable equipment.",
+      "Add downloadable CSV and PDF compliance audit reports for quarterly HR and finance reviews.",
+      "Introduce depreciation tracking and warranty expiration reminders for high-value company hardware."
     ]
   },
   {
     "id": "djifwjfcjnf2",
-    "title": "Import Export Hub",
-    "description": "Import Export Hub is a modern web platform designed to simplify global trade management. Users can browse exportable products, import items directly into their personal dashboard, and manage exports with ease — all within a single, secure, and responsive web application. This is a single-page application (SPA) built with a clean and modern UI, real-time synchronization user management.",
+    "title": "Import Export Hub — Full-Stack Global Trade & Inventory Management Platform",
+    "description": "Import Export Hub is a modern, full-stack B2B and cross-border trade management web platform engineered to streamline international product sourcing and export operations—featuring a live global marketplace, atomic MongoDB inventory synchronization on imports, dual 'My Imports' and 'My Exports' management dashboards, and responsive Light/Dark glassmorphic UI.",
+    "longDescription": [
+      "Import Export Hub bridges global exporters and importers inside a unified, real-time single-page application. Buyers can explore an international catalog of export-ready goods complete with product imagery, origin country tags, unit pricing, seller ratings, and live available stock quantities—filtering listings dynamically via real-time keyword search.",
+      "Whenever an importer places an import order for a specific quantity, the Express.js REST API executes atomic MongoDB `$inc` operations to immediately decrement the global export stock while simultaneously recording the transaction inside the user's personal 'My Imports' ledger—preventing overselling and ensuring instant inventory accuracy across all active sessions.",
+      "On the supply side, exporters can publish new international trade listings, edit unit prices, update available stock counts, or remove obsolete products seamlessly through their dedicated 'My Exports' control panel.",
+      "Secured end-to-end with Firebase Authentication supporting both Email/Password and Google OAuth sign-in alongside protected React Router private routes, the frontend pairs Tailwind CSS and DaisyUI glassmorphic styling with smooth Light and Dark theme switching and toast notifications."
+    ],
     "img": "https://raw.githubusercontent.com/nknilandu/import-export-hub-a10/refs/heads/main/proj2.webp",
+    "screenshots": [
+      "https://raw.githubusercontent.com/nknilandu/import-export-hub-a10/refs/heads/main/proj2.webp"
+    ],
     "tech": [
       "React.js",
       "Node.js",
       "Express.js",
       "MongoDB",
-      "Firebase",
+      "Firebase Auth",
+      "Google OAuth",
       "Tailwind CSS",
+      "DaisyUI",
+      "React Router",
       "Netlify",
       "Vercel"
     ],
-    "github": "https://github.com/nknilandu/hero-app-react-a8.git",
-    "live": "https://heroio-nknilandu.netlify.app/",
+    "github": "https://github.com/nknilandu/import-export-hub-a10",
+    "live": "https://import-export-hub.netlify.app/",
     "imgHoverScale": "scale-105",
+    "keyFeatures": [
+      "Global Export Marketplace & Live Search: Interactive catalog displaying international products with country of origin, unit pricing, ratings, and real-time stock levels.",
+      "Atomic Inventory Synchronization: Real-time MongoDB stock deduction upon every import transaction so global export quantities stay accurate across concurrent users.",
+      "Dual Trade Dashboards ('My Imports' & 'My Exports'): Dedicated workspaces allowing users to track imported shipments, remove records, and perform full CRUD operations on their own export listings.",
+      "Multi-Provider Firebase Authentication: Seamless user onboarding and private route protection supporting both Email/Password and Google OAuth login.",
+      "Adaptive Light & Dark Glassmorphic UI: Modern, responsive layout built with Tailwind CSS and DaisyUI featuring persistent theme switching and interactive confirmation modals."
+    ],
     "challengeFaced": [
-      "Handling real-time synchronization of imports and exports",
-      "Implementing secure authentication for multiple user roles",
-      "Ensuring smooth performance on data-heavy dashboards"
+      "Maintaining real-time stock consistency between global export listings and individual user import records during concurrent import actions.",
+      "Implementing strict client-side and server-side quantity validation to prevent users from importing units exceeding available exporter stock.",
+      "Structuring responsive, high-density trade tables and product cards that remain readable and fast across mobile, tablet, and desktop screens.",
+      "Managing protected route redirects cleanly during asynchronous Firebase authentication state initialization."
     ],
     "futureImprovement": [
-      "Integrate payment gateway for transactions",
-      "Add multi-language support",
-      "Enhance reporting and analytics features"
+      "Integrate live multi-currency exchange rate conversion and automated international freight/customs duty estimators.",
+      "Add verified exporter badges, trade compliance documentation uploads, and direct buyer-seller negotiation messaging.",
+      "Build interactive trade volume and country-wise import/export analytics visualizations using Recharts.",
+      "Implement pagination, category tags, and sorting by price, rating, and origin country for large product catalogs."
     ]
   },
   {
     "id": "ofdjk5weigjf",
-    "title": "HERO.IO – Productive App Landing Page",
-    "description": "A modern, responsive landing page built for showcasing mobile applications. HERO.IO focuses on clean UI, strong visual hierarchy, and conversion-friendly sections to present apps in a professional and engaging way. Designed to highlight app features, platform availability, and user trust with a sleek hero section and polished layout.",
+    "title": "HERO.IO — Productive App Showcase & Interactive Analytics Portal",
+    "description": "HERO.IO is a modern, responsive web portal engineered for discovering, installing, and analyzing productivity applications—featuring a conversion-focused visual hierarchy, real-time search and download-count sorting, interactive Recharts star-rating distribution charts, and persistent LocalStorage installation management.",
+    "longDescription": [
+      "HERO.IO is crafted as a high-conversion app discovery and showcase platform emphasizing clean visual hierarchy, smooth micro-interactions, and data-driven presentation. Visitors can browse curated top productivity apps on the landing page or explore the complete application directory with instant live keyword search and high-to-low / low-to-high download-count sorting.",
+      "Selecting any application opens a dedicated, dynamically routed detail view displaying developer metadata, total download milestones, aggregate review counts, bundle size specifications, and an interactive 1-to-5 star rating distribution bar chart built with Recharts—helping users evaluate user sentiment at a glance.",
+      "To simulate a real app-store experience entirely on the client side, HERO.IO integrates a persistent LocalStorage installation manager. Users can install apps with one click—triggering immediate button state transitions and toast notifications—and manage or uninstall their saved apps anytime from the 'My Installations' dashboard.",
+      "Built with modular React.js components, React Router dynamic routing with custom 404/App-Not-Found fallback views, and Tailwind CSS, HERO.IO delivers instant navigation, smooth loading feedback, and consistent responsiveness across mobile, tablet, and desktop viewports."
+    ],
     "img": "https://github.com/nknilandu/hero-app-react-a8/blob/main/proj3.webp?raw=true",
+    "screenshots": [
+      "https://github.com/nknilandu/hero-app-react-a8/blob/main/proj3.webp?raw=true"
+    ],
     "tech": [
       "React.js",
       "Tailwind CSS",
+      "DaisyUI",
       "Recharts",
-      "JavaScript",
+      "JavaScript (ES6+)",
+      "React Router",
+      "LocalStorage API",
       "Netlify"
     ],
     "github": "https://github.com/nknilandu/hero-app-react-a8.git",
     "live": "https://heroio-nknilandu.netlify.app/",
     "imgHoverScale": "scale-105",
+    "keyFeatures": [
+      "Real-Time Catalog Search & Download Sorting: Instant case-insensitive title filtering paired with ascending and descending download-count sorting across the app directory.",
+      "Interactive Recharts Rating Breakdowns: Responsive horizontal bar charts visualizing 1-star through 5-star review distributions alongside total download and bundle-size KPIs.",
+      "Persistent 'My Installations' Manager: Client-side LocalStorage state engine enabling one-click app installation, duplicate install prevention, uninstallation, and real-time toast feedback.",
+      "Dynamic Client-Side Routing & Error Handling: Seamless React Router navigation across Home, All Apps, App Details, and Installations views with custom 404 and invalid-app fallback screens.",
+      "Conversion-Focused Responsive UI: Polished hero banner, platform download badges, and stats showcase engineered with Tailwind CSS for mobile, tablet, and desktop screens."
+    ],
     "challengeFaced": [
-      "Optimizing responsiveness across devices",
-      "Implementing smooth animations without affecting performance",
-      "Designing sections that maximize user engagement and conversion"
+      "Configuring Recharts ResponsiveContainer components so multi-bar rating distributions scale cleanly without label clipping on compact mobile viewports.",
+      "Keeping LocalStorage installation arrays synchronized across catalog cards, detail views, and the 'My Installations' dashboard without full page reloads.",
+      "Designing graceful empty-state search views and custom error boundaries for invalid dynamic app routes.",
+      "Balancing rich hero graphics, gradient cards, and smooth hover transitions while maintaining fast initial load performance."
     ],
     "futureImprovement": [
-      "Add dynamic content sections using API integration",
-      "Include analytics for user interaction tracking",
-      "Optimize SEO for better visibility"
+      "Connect to a Node.js/MongoDB REST API to support live user-submitted app reviews, dynamic star ratings, and developer app submissions.",
+      "Add multi-category filtering (Productivity, Design, Finance, Developer Tools) and weekly trending app leaderboards.",
+      "Implement dark/light theme persistence and side-by-side app feature/metric comparison views.",
+      "Add progressive image lazy-loading and OpenGraph SEO metadata for shareable app detail links."
     ]
   }
 ]

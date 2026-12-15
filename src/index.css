@@ -5,7 +5,6 @@
 
 @plugin "daisyui/theme" {
   name: "light";
-  default: true;
   --color-primary: #10b981;
   --color-secondary: #a855f7;
   --color-base-200: #f8fafc;
@@ -13,6 +12,7 @@
 
 @plugin "daisyui/theme" {
   name: "dark";
+  default: true;
   --color-primary: #10b981;
   --color-secondary: #a855f7;
   --color-base-200: #05070a;
